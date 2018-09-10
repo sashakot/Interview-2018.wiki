@@ -8,4 +8,5 @@ Links
 - [Scaling Memcache at Facebook](https://cs.uwaterloo.ca/~brecht/courses/854-Emerging-2014/readings/key-value/fb-memcached-nsdi-2013.pdf)
 - [Twitter scaling](https://www.youtube.com/watch?v=z8LU0Cj6BOU)
 - [Facebook graph API](https://www.youtube.com/watch?v=z8LU0Cj6BOU)
+- [Facebook photo storage](https://www.usenix.org/legacy/event/osdi10/tech/full_papers/Beaver.pdf)
 
