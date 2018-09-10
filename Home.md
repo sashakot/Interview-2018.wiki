@@ -18,5 +18,8 @@
 - [Twitter scaling](https://www.youtube.com/watch?v=z8LU0Cj6BOU)
 
 ## Interview questions
-
 - [100 simple interview questions](https://simpleprogrammer.com/programming-interview-questions/)
+
+## Blogs
+
+[Todd Hoff  - highscalability] (http://highscalability.com/)
