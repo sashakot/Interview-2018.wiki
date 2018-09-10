@@ -1,5 +1,5 @@
-Links
------
+### System design
+
 
 - [How does a relational database work](http://coding-geek.com/how-databases-work/)
 - [How does Google search work](http://infolab.stanford.edu/~backrub/google.html)
@@ -11,3 +11,6 @@ Links
 - [Facebook photo storage](https://www.usenix.org/legacy/event/osdi10/tech/full_papers/Beaver.pdf)
 - [Youtube scalability](https://www.youtube.com/watch?v=ZW5_eEKEC28)
 
+### Interview quetions
+
+- [100 simple interview questions](https://simpleprogrammer.com/programming-interview-questions/)
