@@ -1,3 +1,4 @@
 - How many degrees are there in the angle between the hour and minute hands of a clock when the time is a quarter past three?
 - There are some data represented by(x,y,z). Now we want to find the Kth least data. We say (x1, y1, z1) > (x2, y2, z2) when value(x1, y1, z1) > value(x2, y2, z2) where value(x,y,z) = (2^x)*(3^y)*(5^z). Now we can not get it by calculating value(x,y,z) or through other indirect calculations as lg(value(x,y,z)). How to solve it?
 - Suppose we have N companies, and we want to eventually merge them into one big company. How many ways are there to merge?
+- What’s 2 to the power of 64?
