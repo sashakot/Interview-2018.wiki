@@ -1,0 +1,6 @@
+- What sort would you use if you had a large data set on disk and a small amount of ram to work with?
+- What sort would you use if you required tight max time bounds and wanted highly regular performance.
+- Create a fast cached storage mechanism that, given a limitation on the amount of cache memory, will ensure that only the least recently used items are discarded when the cache memory is reached when inserting a new item. It supports 2 functions: String get(T t) and void put(String k, T t).
+- How would you reverse the image on an n by n matrix where each pixel is represented by a bit?
+- What’s the difference between a hashtable and a hashmap?
+- If a person dials a sequence of numbers on the telephone, what possible words/strings can be formed from the letters associated with those numbers?
