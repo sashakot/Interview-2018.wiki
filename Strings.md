@@ -1,1 +1,2 @@
 - Given that you have one string of length N and M small strings of length L. How do you efficiently find the occurrence of each small string in the larger one?
+- Given that you have one string of length N and M small strings of length L. How do you efficiently find the occurrence of each small string in the larger one?
