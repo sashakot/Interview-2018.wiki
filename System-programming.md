@@ -1,1 +1,3 @@
 - You are given a the source to a application which is crashing when run. After running it 10 times in a debugger, you find it never crashes in the same place. The application is single threaded, and uses only the C standard library. What programming errors could be causing this crash? How would you test each one?
+- Write a C program which measures the the speed of a context switch on a UNIX/Linux system.
+- Given a function which produces a random integer in the range 1 to 5, write a function which produces a random integer in the range 1 to 7.
