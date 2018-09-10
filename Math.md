@@ -3,3 +3,4 @@
 - Suppose we have N companies, and we want to eventually merge them into one big company. How many ways are there to merge?
 - What’s 2 to the power of 64?
 - Given a set of coin denominators, find the minimum number of coins to give a certain amount of change.
+- How many lines can be drawn in a 2D plane such that they are equidistant from 3 non-collinear points?
