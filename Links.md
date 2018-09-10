@@ -3,6 +3,10 @@
 ### Misc
 - [How does a relational database work](http://coding-geek.com/how-databases-work/)
 - [Introduction to architecting systems for scale](https://lethain.com/introduction-to-architecting-systems-for-scale/)
+- [Scalability for Dummies](http://www.lecloud.net/tagged/scalability)
+
+### Numbers
+- [Numbers Everyone Should Know](https://everythingisdata.wordpress.com/2009/10/17/numbers-everyone-should-know/)
 
 ### Google
 
