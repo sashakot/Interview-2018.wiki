@@ -9,4 +9,5 @@ Links
 - [Twitter scaling](https://www.youtube.com/watch?v=z8LU0Cj6BOU)
 - [Facebook graph API](https://www.youtube.com/watch?v=z8LU0Cj6BOU)
 - [Facebook photo storage](https://www.usenix.org/legacy/event/osdi10/tech/full_papers/Beaver.pdf)
+- [Youtube scalability](https://www.youtube.com/watch?v=ZW5_eEKEC28)
 
