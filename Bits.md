@@ -1,0 +1,1 @@
+- Write a function that flips the bits inside a byte (either in C++ or Java). 
