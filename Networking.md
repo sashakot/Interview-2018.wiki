@@ -1,0 +1,1 @@
+- What is the C-language command for opening a connection with a foreign host over the internet?
