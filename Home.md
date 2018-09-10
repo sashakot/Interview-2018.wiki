@@ -22,4 +22,4 @@
 
 ## Blogs
 
-[Todd Hoff  - highscalability] (http://highscalability.com/)
+- [Todd Hoff  - highscalability](http://highscalability.com/)
