@@ -5,3 +5,6 @@
 ### Trees
 - Given a binary tree, programmatically you need to prove it is a binary search tree.
 - How do you put a Binary Search Tree in an array in a efficient manner. Hint :: If the node is stored at the ith position and its children are at 2i and 2i+1(I mean level order wise)Its not the most efficient way.
+
+### Dictionary
+- What method would you use to look up a word in a dictionary?
