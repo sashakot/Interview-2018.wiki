@@ -11,3 +11,4 @@
 - Write an algorithm that take a list of n words, and an integer m, and retrieves the mth most frequent word in that list.
 -You are given with three sorted arrays ( in ascending order), you are required to find a triplet ( one element from each array) such that distance is minimum.
 Distance is defined like this : If a[i], b[j] and c[k] are three elements then distance=max(abs(a[i]-b[j]),abs(a[i]-c[k]),abs(b[j]-c[k]))” Please give a solution in O(n) time complexity
+- Given an array, i) find the longest continuous increasing subsequence. ii) find the longest increasing subsequence.
