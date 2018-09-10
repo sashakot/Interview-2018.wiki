@@ -1,3 +1,4 @@
 - Given that you have one string of length N and M small strings of length L. How do you efficiently find the occurrence of each small string in the larger one?
 - Given that you have one string of length N and M small strings of length L. How do you efficiently find the occurrence of each small string in the larger one?
 - Given That One of the strings is very very long , and the other one could be of various sizes. Windowing will result in O(N+M) solution but could it be better? May be NlogM or even better?
+- Write some code to reverse a string.
