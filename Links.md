@@ -24,3 +24,7 @@
 ## Blogs
 
 - [Todd Hoff  - highscalability](http://highscalability.com/)
+
+## Links to check
+
+- https://github.com/marshiker/wiki/wiki/HFT
