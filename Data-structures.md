@@ -14,3 +14,4 @@
 - Given two linked lists, return the intersection of the two lists: i.e. return a list containing only the elements that occur in both of the input lists.
 - Write a function to find the middle node of a single link list.
 -There is a linked list of numbers of length N. N is very large and you don’t know N. You have to write a function that will return k random numbers from the list. Numbers should be completely random. Hint: 1. Use random function rand() (returns a number between 0 and 1) and irand() (return either 0 or 1) 2. It should be done in O(n).
+- How to find the 3rd element from end, in a singly linked, in a single pass?
