@@ -5,3 +5,4 @@
 - What’s the difference between a hashtable and a hashmap?
 - If a person dials a sequence of numbers on the telephone, what possible words/strings can be formed from the letters associated with those numbers?
 - Order the functions in order of their asymptotic performance: 1) 2^n 2) n^100 3) n! 4) n^n
+- How long it would take to sort 1 trillion numbers? Come up with a good estimate.
