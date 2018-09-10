@@ -5,3 +5,4 @@
 - Given a set of coin denominators, find the minimum number of coins to give a certain amount of change.
 - How many lines can be drawn in a 2D plane such that they are equidistant from 3 non-collinear points?
 - You have eight balls all of the same size. 7 of them weigh the same, and one of them weighs slightly more. How can you fine the ball that is heavier by using a balance and only two weighings?
+- Implement division (without using the divide operator, obviously).
