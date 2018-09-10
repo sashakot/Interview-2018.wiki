@@ -1,7 +1,8 @@
 ## System design
 
-### DB
+### Misc
 - [How does a relational database work](http://coding-geek.com/how-databases-work/)
+- [Introduction to architecting systems for scale](https://lethain.com/introduction-to-architecting-systems-for-scale/)
 
 ### Google
 
