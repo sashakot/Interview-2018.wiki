@@ -17,6 +17,6 @@
 - [Instagram](https://instagram-engineering.com/what-powers-instagram-hundreds-of-instances-dozens-of-technologies-adf2e22da2ad)
 - [Twitter scaling](https://www.youtube.com/watch?v=z8LU0Cj6BOU)
 
-### Interview questions
+## Interview questions
 
 - [100 simple interview questions](https://simpleprogrammer.com/programming-interview-questions/)
