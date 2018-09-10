@@ -4,6 +4,7 @@
 
 ### Trees
 - Given a binary tree, programmatically you need to prove it is a binary search tree.
+- :point_down: How to check if a binary tree is balanced or not?
 - How do you put a Binary Search Tree in an array in a efficient manner. Hint :: If the node is stored at the ith position and its children are at 2i and 2i+1(I mean level order wise)Its not the most efficient way.
 - Tree search algorithms. Write BFS and DFS code, explain run time and space requirements. Modify the code to handle trees with weighted edges and loops with BFS and DFS, make the code print out path to goal state.
 
