@@ -14,3 +14,4 @@ Distance is defined like this : If a[i], b[j] and c[k] are three elements then d
 - Given an array, i) find the longest continuous increasing subsequence. ii) find the longest increasing subsequence.
 - Write a program for displaying the ten most frequent words in a file such that your program should be efficient in all complexity measures.
 - Given a file of 4 billion 32-bit integers, how to find one that appears at least twice?
+- You are given a small sorted list of numbers, and a very very long sorted list of numbers – so long that it had to be put on a disk in different blocks. How would you find those short list numbers in the bigger one?
