@@ -8,3 +8,5 @@
 - How long it would take to sort 1 trillion numbers? Come up with a good estimate
 - There is linked list of millions of node and you do not know the length of it. Write a function which will return a random number from the list.
 - How do you find out the fifth maximum element in an Binary Search Tree in efficient manner.
+- Write an algorithm that take a list of n words, and an integer m, and retrieves the mth most frequent word in that list.
+What’s 2 to the power of 64?
