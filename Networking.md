@@ -1,1 +1,2 @@
 - What is the C-language command for opening a connection with a foreign host over the internet?
+- Explain how congestion control works in the TCP protocol.
