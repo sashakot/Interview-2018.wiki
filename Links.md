@@ -27,6 +27,7 @@
 
 ## Interview questions
 - [50 simple interview questions](https://simpleprogrammer.com/programming-interview-questions/)
+- [codercareer](http://codercareer.blogspot.com/p/string-interview-questions.html)
 
 ## Blogs
 
