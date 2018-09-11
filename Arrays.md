@@ -27,7 +27,7 @@ void foo(int *a, int *b, size_t s)
          tmp *= a[i];
          b[i + 1] = tmp;  
     }
-    tmp = a[size - 1]    
+    tmp = a[size - 1];   
     for (i = size - 2; i >=0; i--) {
         tmp *= a[i];
         b[i] *= tmp;
