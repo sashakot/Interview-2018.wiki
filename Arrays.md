@@ -23,9 +23,9 @@ void foo(int *a, int *b, size_t s)
     b[0] = 1;
     tmp = 1; 
 
-    for (i = 0; i < size -1; ++i) {
+    for (i = 0; i < size - 1; ++i) {
          tmp *= a[i];
-         b[i+1] = tmp;  
+         b[i + 1] = tmp;  
     }
     tmp = a[size - 1]    
     for (/*i = size - 2*/; i >=0; i--) {
