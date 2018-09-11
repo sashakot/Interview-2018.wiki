@@ -12,7 +12,60 @@
 - What method would you use to look up a word in a dictionary?
 
 ### Linked lists
-- Given two linked lists, return the intersection of the two lists: i.e. return a list containing only the elements that occur in both of the input lists.
-- Write a function to find the middle node of a single link list.
--There is a linked list of numbers of length N. N is very large and you don’t know N. You have to write a function that will return k random numbers from the list. Numbers should be completely random. Hint: 1. Use random function rand() (returns a number between 0 and 1) and irand() (return either 0 or 1) 2. It should be done in O(n).
-- How to find the 3rd element from end, in a singly linked, in a single pass?
+- [x] Given two linked lists, return the intersection of the two lists: i.e. return a list containing only the elements that occur in both of the input lists.
+
+``` C
+Once two linked list intersect, the rest of elements belong to both lists
+
+A1 -> A2 \
+           -> A3,B3 -> A4,B4 -> NULL
+B1 -> B2 /
+
+struct node {
+     int val;
+     struct node *next;
+}
+
+int list_lenght(const struct node *head)
+{
+     int l = 1;
+
+     if (!head)
+        return 0;
+
+     for(; head->next; l++);
+     
+     return l; 
+}
+
+struct node *get_common_part(const struct node *head1, const struct *head2)
+{
+       struct node *f, *s;
+       int l1 = list_lenght(head1);
+       int l2 = list_lenght(head2);
+       int delay;
+
+       if (!l2 || !l2)
+           return NULL;
+
+      if (l1 >= l2) {
+          f = head1; s = head2;
+          delay = l1 - l2;
+      } else {
+          f = head2, s = head1;
+          delay = l2 - l1;
+      }
+    for(; delay; delay--, f = f->next);
+
+    while(f) {
+        if (f == s)
+            return f;
+        f = f->next;
+        s = s->next
+    }    
+}
+```
+
+- [ ] Write a function to find the middle node of a single link list.
+- [ ] There is a linked list of numbers of length N. N is very large and you don’t know N. You have to write a function that will return k random numbers from the list. Numbers should be completely random. Hint: 1. Use random function rand() (returns a number between 0 and 1) and irand() (return either 0 or 1) 2. It should be done in O(n).
+- [ ] How to find the 3rd element from end, in a singly linked, in a single pass?
