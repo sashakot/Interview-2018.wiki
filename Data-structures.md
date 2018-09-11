@@ -67,6 +67,47 @@ struct node *get_common_part(const struct node *head1, const struct *head2)
 }
 ```
 
-- [ ] Write a function to find the middle node of a single link list.
+- [x] Write a function to find the middle node of a single link list.
+
+``` C
+// Find length and iterate list again for length/2 
+
+struct node *get_middle(const struct *node head)
+{
+     int n = list_lenght(head), i;
+     
+     if (!n)
+         return NULL;
+    
+     for (i = 0; i < n/2; ++i, head = head->next);
+
+     return head; 
+}
+
+ // Slow and fast pointer
+
+struct node *get_middle(const struct *node head)
+{
+     struct node *fast = head, *slow = head;
+     if (!head)
+        return NULL;
+
+     if (head->next)
+        return head;
+
+     while (fast->next) {
+           fast = fast->next;
+           if (fast->next)
+              fast = fast->next;
+           else
+               return slow;
+
+           slow = slow->next; 
+     }
+     return slow;   
+}
+```
+
+
 - [ ] There is a linked list of numbers of length N. N is very large and you don’t know N. You have to write a function that will return k random numbers from the list. Numbers should be completely random. Hint: 1. Use random function rand() (returns a number between 0 and 1) and irand() (return either 0 or 1) 2. It should be done in O(n).
 - [ ] How to find the 3rd element from end, in a singly linked, in a single pass?
