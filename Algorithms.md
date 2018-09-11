@@ -9,7 +9,7 @@
 - [ ] There is linked list of millions of node and you do not know the length of it. Write a function which will return a random number from the list.
 - [ ] How do you find out the fifth maximum element in an Binary Search Tree in efficient manner.
 - [ ] Write an algorithm that take a list of n words, and an integer m, and retrieves the mth most frequent word in that list.
-- [ ]You are given with three sorted arrays ( in ascending order), you are required to find a triplet ( one element from each array) such that distance is minimum.
+- [ ] You are given with three sorted arrays ( in ascending order), you are required to find a triplet ( one element from each array) such that distance is minimum.
 Distance is defined like this : If a[i], b[j] and c[k] are three elements then distance=max(abs(a[i]-b[j]),abs(a[i]-c[k]),abs(b[j]-c[k]))” Please give a solution in O(n) time complexity
 - [ ] Given an array, i) find the longest continuous increasing subsequence. ii) find the longest increasing subsequence.
 - [ ] Write a program for displaying the ten most frequent words in a file such that your program should be efficient in all complexity measures.
@@ -23,4 +23,4 @@ Distance is defined like this : If a[i], b[j] and c[k] are three elements then d
 - [ ] Suppose you have an NxN matrix of positive and negative integers. Write some code that finds the sub-matrix with the maximum sum of its elements.
 - [ ] You are given a list of numbers. When you reach the end of the list you will come back to the beginning of the list (a circular list). Write the most efficient algorithm to find the minimum # in this list. Find any given # in the list. The numbers in the list are always increasing but you don’t know where the circular list begins, ie: 38, 40, 55, 89, 6, 13, 20, 23, 36.
 Write a function f(a, b) which takes two character string arguments and returns a string containing only the characters found in both strings in the order of a. Write a version which is order N-squared and one which is order N.
-- :point_down: Write a function to print nth number in Fibonacci series?
+- [ ] :point_down: Write a function to print nth number in Fibonacci series?
