@@ -37,3 +37,26 @@ void foo(int *a, int *b, size_t s)
 ```
 
 - :point_down: How to find all pairs of elements in an integer array, whose sum is equal to a given number?
+
+``` C
+Sorting approach
+
+void foo(const int *arr, size_t n, int S)
+{
+    int l = 0, r = n - 1;
+    int tmp;
+    quicksort(arr, n);
+
+    while(l < r) {
+        tmp = arr[l] + arr[l];
+        if (tmp == S) {   // What about duplications ? 
+           printf("%d , %d\n", l,r);
+           l++;
+        }  else if (tmp < S) then {
+           l++; 
+        } else {
+           r--;
+        }
+    }
+}
+```
