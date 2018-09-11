@@ -62,7 +62,8 @@ struct node *get_common_part(const struct node *head1, const struct *head2)
             return f;
         f = f->next;
         s = s->next
-    }    
+    }
+    return NULL;    
 }
 ```
 
